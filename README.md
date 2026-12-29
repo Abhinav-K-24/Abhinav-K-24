@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Abhinav K 👋
 
-<!--
-**Abhinav-K-24/Abhinav-K-24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | Web Development Enthusiast
 
-Here are some ideas to get you started:
+I enjoy building web applications that solve everyday problems.
+I am currently improving my skills in frontend development and
+programming through practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+- Responsive Web Design
+
+## 🚀 Featured Projects
+
+### 💗 H-Tracker
+A browser-based health tracker for water intake, steps,
+sleep, weight and mood, with daily summaries and charts.
+
+[View Project](https://github.com/Abhinav-K-24/health-Tracker)
+
+### 🥊 Boxing Trainer
+An interactive boxing training web app with animated punches,
+footwork, combo drills, a round timer and progress tracking.
+
+[View Project](https://github.com/Abhinav-K-24/Boxing-app)
+
+### 🌐 Personal Portfolio
+A personal portfolio website built with HTML.
+
+[View Project](https://github.com/Abhinav-K-24/html-portfolio)
+
+## 🌱 Currently Learning
+
+- JavaScript
+- Data Structures and Algorithms
+- Web Application Development
+
+## 🤝 Connect With Me
+
+- GitHub: [Abhinav-K-24](https://github.com/Abhinav-K-24)
+
+---
+
+⭐ Feel free to explore my repositories.
